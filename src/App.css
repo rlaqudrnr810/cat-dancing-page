@@ -1,0 +1,45 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app h1 {
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Typography - Mobile */
+@media (max-width: 480px) {
+  .app {
+    padding: 1rem;
+  }
+
+  .app h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Responsive Typography - Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .app h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.8rem;
+  }
+}
+
+/* Responsive Typography - Desktop */
+@media (min-width: 769px) {
+  .app h1 {
+    font-size: 3.5rem;
+    margin-bottom: 2.5rem;
+  }
+}
